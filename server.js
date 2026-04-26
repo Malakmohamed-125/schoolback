@@ -91,5 +91,5 @@ app.delete('/teacher/:id', async (req, res) => {
     } catch (error) { return res.status(500).json({ error: 'Error deleting teacher' }); }
 });
 
-const PORT = process.env.PORT || 3500;
+const PORT = process.env.PORT || 8080;
 app.listen(PORT, () => console.log(`Listening on Port ${PORT}`));
